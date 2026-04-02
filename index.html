@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="font-awesome-4.7.0/font-awesome-4.7.0/css/font-awesome.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="music-player">
+            <img src="" class="image" id="img" alt="" height="190px" width="200px">
+            <h1 class="heading-1" id="title"></h1>
+            <p class="para-1" id="singer"></p>
+            <audio id="song">
+                <source src="">
+            </audio>
+            <input type="range" value="0" class="range" id="progress">
+            <div class="controls">
+                <div class="backward" id="back" onclick="previous()"> <i class="fa fa-backward " aria-hidden="true"></i></div>
+                <div class="play"  onclick="play()"><i id="pause" class="fa fa-play" aria-hidden="true"></i></div>
+                <div class="backward" id="for" onclick="forward()"><i class="fa fa-forward " aria-hidden="true"></i></div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
